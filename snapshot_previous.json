@@ -1,6 +1,10 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "bills": {
+    "Farm, Food, and National Security Act of 2026": {
+      "status": "Received in the Senate.",
+      "risk": "MEDIUM"
+    },
     "Hemp Guardrails Act": {
       "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
       "risk": "LOW"
@@ -9,16 +13,8 @@
       "status": "Referred to the Subcommittee on Conservation, Research, and Biotechnology.",
       "risk": "MEDIUM"
     },
-    "Farm, Food, and National Security Act of 2026": {
-      "status": "Received in the Senate.",
-      "risk": "MEDIUM"
-    },
     "Protecting American Hemp Farmers Act": {
       "status": "Referred to the House Committee on Ways and Means.",
-      "risk": "LOW"
-    },
-    "VA Medicinal Cannabis Research Act of 2026": {
-      "status": "Referred to the Subcommittee on Health.",
       "risk": "LOW"
     },
     "Cannabis Administration and Opportunity Act": {
@@ -63,6 +59,10 @@
     }
   },
   "executive": [
+    {
+      "title": "Bulk Manufacturer of Controlled Substances Application: Groff NA Hemplex LLC",
+      "date": "2026-12-02"
+    },
     {
       "title": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Extension Without Change of a Previously Approved Collection; Title-Application for Certificates of Pardon for the Offense of Simple Possession of Marijuana-E.O.",
       "date": "2026-11-18"
