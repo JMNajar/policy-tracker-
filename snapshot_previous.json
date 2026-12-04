@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "bills": {
     "Farm, Food, and National Security Act of 2026": {
       "status": "Received in the Senate.",
@@ -15,6 +15,10 @@
     },
     "Protecting American Hemp Farmers Act": {
       "status": "Referred to the House Committee on Ways and Means.",
+      "risk": "LOW"
+    },
+    "VA Medicinal Cannabis Research Act of 2026": {
+      "status": "Referred to the Subcommittee on Health.",
       "risk": "LOW"
     },
     "Cannabis Administration and Opportunity Act": {
@@ -39,10 +43,6 @@
     },
     "Lawful Hemp Protection Act": {
       "status": "Referred to the Committee on Ways and Means, and in addition to the Committees on Energy and Commerce, Agriculture, and ",
-      "risk": "LOW"
-    },
-    "STATES 2.0 Act": {
-      "status": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on the Judiciary, and Transportation",
       "risk": "LOW"
     },
     "Hemp Safety Enforcement Act": {
