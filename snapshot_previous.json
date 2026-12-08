@@ -1,17 +1,13 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "bills": {
-    "To amend the Agricultural Marketing Act of 1946 to modify the definition of the term \"hemp\", and for other purposes.": {
-      "status": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Agriculture, Veterans' Affairs, a",
+    "Hemp Guardrails Act": {
+      "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
       "risk": "LOW"
     },
     "Farm, Food, and National Security Act of 2026": {
       "status": "Received in the Senate.",
       "risk": "MEDIUM"
-    },
-    "Hemp Guardrails Act": {
-      "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "risk": "LOW"
     },
     "MORE Act": {
       "status": "Referred to the Subcommittee on Conservation, Research, and Biotechnology.",
