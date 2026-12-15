@@ -446,7 +446,7 @@ document.addEventListener('keydown', function(e) { if (e.key === 'Escape') close
 <div class="container" style="padding-top:2rem;padding-bottom:1rem">
   <span class="section-tag tag-red">WEEK IN REVIEW</span>
   <h2>What Changed This Week</h2>
-  <p class="section-intro">1 change since 2026-12-14. Automatically compared against last week's build.</p>
+  <p class="section-intro">5 changes since 2026-12-15. Automatically compared against last week's build.</p>
   
 <table class="data-table" style="margin-bottom:0">
   <thead><tr>
@@ -459,6 +459,26 @@ document.addEventListener('keydown', function(e) { if (e.key === 'Escape') close
     <td style="width:80px;text-align:center"><span style="color:#E65100;font-weight:800;">UPDATE</span></td>
     <td style="font-weight:600;color:var(--navy)">Hemp Guardrails Act</td>
     <td style="color:var(--muted);font-size:.82rem">Status changed → <em>Referred to the Committee on Energy and Commerce, and in addition to the Committees on Agriculture, Veterans' Affairs, a</em></td>
+  </tr>
+  <tr onclick="window.open('https://www.congress.gov/bill/119th-congress/house-bill/8394','_blank')" style="cursor:pointer" title="View on Congress.gov">
+    <td style="width:80px;text-align:center"><span style="color:#2D6B2D;font-weight:800;">NEW</span></td>
+    <td style="font-weight:600;color:var(--navy)">Higher Education Marijuana Research Act of 2026</td>
+    <td style="color:var(--muted);font-size:.82rem">Added to tracker — <span class="risk-badge risk-low">LOW</span></td>
+  </tr>
+  <tr onclick="window.open('https://www.congress.gov/bill/119th-congress/house-bill/2934','_blank')" style="cursor:pointer" title="View on Congress.gov">
+    <td style="width:80px;text-align:center"><span style="color:#2D6B2D;font-weight:800;">NEW</span></td>
+    <td style="font-weight:600;color:var(--navy)">STATES 2.0 Act</td>
+    <td style="color:var(--muted);font-size:.82rem">Added to tracker — <span class="risk-badge risk-low">LOW</span></td>
+  </tr>
+  <tr onclick="window.open('https://www.congress.gov/bill/119th-congress/senate-bill/4315','_blank')" style="cursor:pointer" title="View on Congress.gov">
+    <td style="width:80px;text-align:center"><span style="color:#2D6B2D;font-weight:800;">NEW</span></td>
+    <td style="font-weight:600;color:var(--navy)">Hemp Safety Enforcement Act</td>
+    <td style="color:var(--muted);font-size:.82rem">Added to tracker — <span class="risk-badge risk-medium">MEDIUM</span></td>
+  </tr>
+  <tr onclick="window.open('https://www.congress.gov/bill/119th-congress/senate-bill/4345','_blank')" style="cursor:pointer" title="View on Congress.gov">
+    <td style="width:80px;text-align:center"><span style="color:#2D6B2D;font-weight:800;">NEW</span></td>
+    <td style="font-weight:600;color:var(--navy)">Marijuana Impact on Medicaid Act of 2026</td>
+    <td style="color:var(--muted);font-size:.82rem">Added to tracker — <span class="risk-badge risk-low">LOW</span></td>
   </tr></tbody>
 </table>
 </div>
@@ -618,32 +638,6 @@ if(typeof toggleBrief==='undefined'){
 }
 </script>
     </div>
-    <div class="card" data-sectors="hemp">
-      <div class="card-source">Politico</div>
-      <div class="card-title"><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxNSm9DTS16cFR0M2diZjc4UjR2OHdMV0NRcWdhbEZaVWNES3NPb0VQRkVkeDVqZU5MVi13TWJTUE9Da0o3ekRxbERjOGJleGpuYV9PVmNVNnNZSXpOMWRiTWREbzhPYXBJenRfT1R6U3BOVmg1blNncVBfTzlvUlAwbzhaS1pTMUo5a3BxdnNfUjJXQnRVcGxr?oc=5" target="_blank" rel="noopener">Hemp gummies are now banned, as Congress ignores Trump - Politico</a></div>
-      <div class="card-meta">Dec 11, 2026</div>
-      <div style="margin-top:.65rem">
-  <button onclick="toggleBrief('91407f35431f3427')" style="background:none;border:none;padding:0;color:#2D6B2D;font-size:.75rem;font-weight:700;cursor:pointer;display:flex;align-items:center;gap:.3rem">
-    <span id="arr-91407f35431f3427" style="font-size:.65rem">&#9654;</span> Executive Briefing
-  </button>
-  <div id="brief-91407f35431f3427" style="display:none;margin-top:.5rem;background:#E8F5E9;border-left:3px solid #2D6B2D;border-radius:0 6px 6px 0;padding:.6rem .85rem;font-size:.78rem;line-height:1.55">
-    <div style="margin-bottom:.3rem"><span style="font-weight:800;color:#1B4332">IMPACT</span>&nbsp;&nbsp;Federal prohibition of hemp-derived cannabinoid gummies (Delta-8, Delta-10, HHC) eliminates a major revenue stream for multi-state operators and creates immediate inventory/compliance liability for products currently in distribution.</div>
-    <div style="margin-bottom:.3rem"><span style="font-weight:800;color:#1B4332">TIMELINE</span>&nbsp;&nbsp;Congressional action bypassed executive intervention; enforcement timeline unclear but expect FDA and state-level crackdowns within 30-90 days as regulations are finalized and state attorneys general receive guidance.</div>
-    <div><span style="font-weight:800;color:#2D6B2D">ACTION</span>&nbsp;&nbsp;Conduct immediate audit of hemp-derived product SKUs, halt new orders, and brief legal/compliance teams on potential product recalls while monitoring state-by-state enforcement patterns to determine if exit timing should precede federal enforcement sweep.</div>
-  </div>
-</div>
-<script>
-if(typeof toggleBrief==='undefined'){
-  function toggleBrief(id){
-    var el=document.getElementById('brief-'+id);
-    var arr=document.getElementById('arr-'+id);
-    var open=el.style.display!=='none'&&el.style.display!=='';
-    el.style.display=open?'none':'block';
-    arr.innerHTML=open?'&#9654;':'&#9660;';
-  }
-}
-</script>
-    </div>
     <div class="card" data-sectors="cultivation,hemp">
       <div class="card-source">Cannabis Business Times</div>
       <div class="card-title"><a href="https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcXk0M0YyTldVclA1VlIxTXI2NTROUXg2WGw1eUlWLTJXSFJPTmluQjhVWmNNUDJrRHdOek5HNG9QWmtvVmJ0UE5OUVcza3VkWU14ZFAwZi1LMHQycVZMUmVJSDRKbm93cWRQOTdrcEpFUEdJTUdabTRvdkx6YVFfRG5NX3pWaGNrREFjS2RXM2MxcjlpWGJnUG5IbEswNmNfb2ZMc3pNWGJWbHJfSUxsaHJibE5RdHNMR2d3YlE5RXF2NXdNbWpEOWJtZjNsalBqTEFEY0tCS2pNUVhsbXNMMTZpdTdLN29hZ3RrdXV1TFV5bzM5?oc=5" target="_blank" rel="noopener">US House Passes 2026 Farm Bill With Total THC Hemp Definition - Cannabis Business Times</a></div>
@@ -656,32 +650,6 @@ if(typeof toggleBrief==='undefined'){
     <div style="margin-bottom:.3rem"><span style="font-weight:800;color:#1B4332">IMPACT</span>&nbsp;&nbsp;A "total THC" hemp definition in the 2026 Farm Bill will eliminate the current 0.3% Delta-9 THC loophole that has allowed intoxicating hemp-derived products (Delta-8, THC-O, HHC) to proliferate outside FDA regulation, potentially collapsing a $5B+ unregulated market segment and forcing product reformulation or exit from affected SKUs.</div>
     <div style="margin-bottom:.3rem"><span style="font-weight:800;color:#1B4332">TIMELINE</span>&nbsp;&nbsp;The bill passed the House in 2024; Senate passage and Presidential signature likely in 2025, with implementation expected before the 2026 farm bill's effective date, though regulatory guidance on enforcement mechanisms may take 6-12 months post-enactment.</div>
     <div><span style="font-weight:800;color:#2D6B2D">ACTION</span>&nbsp;&nbsp;Immediately audit your product portfolio for Delta-8, Delta-10, THC-O, and other</div>
-  </div>
-</div>
-<script>
-if(typeof toggleBrief==='undefined'){
-  function toggleBrief(id){
-    var el=document.getElementById('brief-'+id);
-    var arr=document.getElementById('arr-'+id);
-    var open=el.style.display!=='none'&&el.style.display!=='';
-    el.style.display=open?'none':'block';
-    arr.innerHTML=open?'&#9654;':'&#9660;';
-  }
-}
-</script>
-    </div>
-    <div class="card" data-sectors="hemp">
-      <div class="card-source">PBS</div>
-      <div class="card-title"><a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxQU0ZkbE05RXJaNmJqRzJBMTBKYlowTVcycjR5aXlZcTdSTGY0VmIzT3dOaGp3YlBYMnowMzFUSmFGRHp0TElfRGVZYTZYWl9HaGp2NnBLOF9PTlAybk1ZR0thNnVnd00wbFNURE50QVB1RzM0LURJdW01VmRPSFMtNjUxMVlneWRieS1jUVEza19aOE9fYTVqN2xqNjRQaXRGS0lPWWtQRnFSVDdFQ0hnT0NOZndfQTcxNDRpUWlpOUF4bUMyQTEw?oc=5" target="_blank" rel="noopener">A new federal ban will eviscerate the market for hemp THC seltzers and gummies, industry says - PBS</a></div>
-      <div class="card-meta">Dec 11, 2026</div>
-      <div style="margin-top:.65rem">
-  <button onclick="toggleBrief('9674fae86c4e1b77')" style="background:none;border:none;padding:0;color:#2D6B2D;font-size:.75rem;font-weight:700;cursor:pointer;display:flex;align-items:center;gap:.3rem">
-    <span id="arr-9674fae86c4e1b77" style="font-size:.65rem">&#9654;</span> Executive Briefing
-  </button>
-  <div id="brief-9674fae86c4e1b77" style="display:none;margin-top:.5rem;background:#E8F5E9;border-left:3px solid #2D6B2D;border-radius:0 6px 6px 0;padding:.6rem .85rem;font-size:.78rem;line-height:1.55">
-    <div style="margin-bottom:.3rem"><span style="font-weight:800;color:#1B4332">IMPACT</span>&nbsp;&nbsp;Federal prohibition of hemp-derived THC beverages and edibles eliminates a $4.8B category that many cannabis retailers positioned as compliant alternatives to state-regulated products, forcing immediate portfolio rationalization and potential inventory write-downs.</div>
-    <div style="margin-bottom:.3rem"><span style="font-weight:800;color:#1B4332">TIMELINE</span>&nbsp;&nbsp;Ban enforcement timeline varies by state; federal implementation likely 60-180 days pending final rule publication, but several states (NY, CA) may move faster—monitor Federal Register and state AG offices weekly.</div>
-    <div><span style="font-weight:800;color:#2D6B2D">ACTION</span>&nbsp;&nbsp;Audit current hemp THC SKU inventory and revenue exposure this week; simultaneously brief legal counsel on state-by-state enforcement risk and begin stakeholder mapping with trade associations (NCA, CCA) to coordinate industry challenge or pivot strategy.</div>
   </div>
 </div>
 <script>
@@ -734,6 +702,58 @@ if(typeof toggleBrief==='undefined'){
     <div style="margin-bottom:.3rem"><span style="font-weight:800;color:#1B4332">IMPACT</span>&nbsp;&nbsp;New hemp testing standards will likely tighten compliance requirements for CBD and smokable hemp products, potentially invalidating current inventory and requiring lab revalidation across your supply chain.</div>
     <div style="margin-bottom:.3rem"><span style="font-weight:800;color:#1B4332">TIMELINE</span>&nbsp;&nbsp;House passage moves this to Senate; expect 60-90 days for potential enactment if Senate advances the bill before year-end recess.</div>
     <div><span style="font-weight:800;color:#2D6B2D">ACTION</span>&nbsp;&nbsp;Audit your current hemp testing protocols and lab certifications this week to identify compliance gaps, then brief your COO on potential inventory write-downs and retesting costs before Q4 close.</div>
+  </div>
+</div>
+<script>
+if(typeof toggleBrief==='undefined'){
+  function toggleBrief(id){
+    var el=document.getElementById('brief-'+id);
+    var arr=document.getElementById('arr-'+id);
+    var open=el.style.display!=='none'&&el.style.display!=='';
+    el.style.display=open?'none':'block';
+    arr.innerHTML=open?'&#9654;':'&#9660;';
+  }
+}
+</script>
+    </div>
+    <div class="card" data-sectors="hemp">
+      <div class="card-source">CNBC</div>
+      <div class="card-title"><a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE14MzhQTWlUM20xX2s0bWU1M0xCNWpMTEhqcjVtSFliM25NODRnU1NxbzF1SnBDWTRnS053elV1WjcwWFh0OFFRbGZZYk1DMUtPaWJ5ZnNITG5kZi1acTZVZFBNTlVTaWZJNlZFU2p2bnQ2TUdyT1VmM2V4WU7SAYIBQVVfeXFMT2UzODhTMEZlMG0yT0pFZEl6NThseDV0UlllU2NIZ2Y4bzZKV0hST3VBTXJNaG4tXzZCUVBxMlQyRTNraFhZLWdUYm80Vmdrd1FMUEZVQV9wNFR4cmJtUTdEQnNZSV9ibDNLeHN6ZkhnSFJWendCZUdwd0NxQWFXR0ktQQ?oc=5" target="_blank" rel="noopener">U.S. hemp THC restrictions take effect after shoppers rush to stock up - CNBC</a></div>
+      <div class="card-meta">Dec 11, 2026</div>
+      <div style="margin-top:.65rem">
+  <button onclick="toggleBrief('71fe28576be02d4e')" style="background:none;border:none;padding:0;color:#2D6B2D;font-size:.75rem;font-weight:700;cursor:pointer;display:flex;align-items:center;gap:.3rem">
+    <span id="arr-71fe28576be02d4e" style="font-size:.65rem">&#9654;</span> Executive Briefing
+  </button>
+  <div id="brief-71fe28576be02d4e" style="display:none;margin-top:.5rem;background:#E8F5E9;border-left:3px solid #2D6B2D;border-radius:0 6px 6px 0;padding:.6rem .85rem;font-size:.78rem;line-height:1.55">
+    <div style="margin-bottom:.3rem"><span style="font-weight:800;color:#1B4332">IMPACT</span>&nbsp;&nbsp;Hemp-derived THC product restrictions will compress addressable market for delta-8/delta-10 producers and retailers, forcing portfolio realignment toward compliant cannabis or CBD segments or risk inventory obsolescence and regulatory enforcement.</div>
+    <div style="margin-bottom:.3rem"><span style="font-weight:800;color:#1B4332">TIMELINE</span>&nbsp;&nbsp;Restrictions took effect immediately as of publication; existing non-compliant inventory must be cleared or destroyed before federal enforcement intensifies over the next 60-90 days.</div>
+    <div><span style="font-weight:800;color:#2D6B2D">ACTION</span>&nbsp;&nbsp;Conduct immediate audit of delta-8/delta-10 SKU exposure and revenue dependency, then meet with legal/compliance teams to map migration strategy—whether pivoting to state-legal cannabis sales, reformulating products, or exiting segments entirely.</div>
+  </div>
+</div>
+<script>
+if(typeof toggleBrief==='undefined'){
+  function toggleBrief(id){
+    var el=document.getElementById('brief-'+id);
+    var arr=document.getElementById('arr-'+id);
+    var open=el.style.display!=='none'&&el.style.display!=='';
+    el.style.display=open?'none':'block';
+    arr.innerHTML=open?'&#9654;':'&#9660;';
+  }
+}
+</script>
+    </div>
+    <div class="card" data-sectors="executive,hemp">
+      <div class="card-source">Marijuana Moment</div>
+      <div class="card-title"><a href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxNc2t4ak1QaExSS3hXM0dxcmdNbHVid0RFVmJJTndSQXB3dlNoTmlTMnlKZE5jbFllVC1qOWo2Q3Z1SjJMcEZxa2FzdzQ5TkZuTGt0RWFRUVRrdXd2UUJtZnR5bkMzUWpad2haN2RPV3hrMVVGSDYyNEtpU3RUT3NtWkxUVXhOT2o3NnE5LXFsX1lXYjIxZkVSd3BIeVQ5dFhsNGdUNGIzMHBtT04xdVNTbVcyT0tpNm1tQzJoZnAzVk9NTk5kX3dRT2FzaWJDNEEwMkdKYndCWWlVeUl0a3p4MGh4dzVaWDQ?oc=5" target="_blank" rel="noopener">Congress Will 'Circle Back Immediately' On Hemp Ban, GOP Senator Says, As Another Lawmaker Pushes Trump For Executive Or</a></div>
+      <div class="card-meta">Dec 11, 2026</div>
+      <div style="margin-top:.65rem">
+  <button onclick="toggleBrief('b9215548d561169a')" style="background:none;border:none;padding:0;color:#2D6B2D;font-size:.75rem;font-weight:700;cursor:pointer;display:flex;align-items:center;gap:.3rem">
+    <span id="arr-b9215548d561169a" style="font-size:.65rem">&#9654;</span> Executive Briefing
+  </button>
+  <div id="brief-b9215548d561169a" style="display:none;margin-top:.5rem;background:#E8F5E9;border-left:3px solid #2D6B2D;border-radius:0 6px 6px 0;padding:.6rem .85rem;font-size:.78rem;line-height:1.55">
+    <div style="margin-bottom:.3rem"><span style="font-weight:800;color:#1B4332">IMPACT</span>&nbsp;&nbsp;A potential federal hemp ban could disrupt supply chains for CBD products and hemp-derived cannabinoids, forcing companies to rapidly shift sourcing strategies or pivot product portfolios if Congress acts on agricultural restrictions.</div>
+    <div style="margin-bottom:.3rem"><span style="font-weight:800;color:#1B4332">TIMELINE</span>&nbsp;&nbsp;No formal legislative deadline exists, but "circling back immediately" suggests renewed Congressional action within the next 60-90 days once budget priorities stabilize; executive order pathway could bypass Congress entirely with unpredictable timing.</div>
+    <div><span style="font-weight:800;color:#2D6B2D">ACTION</span>&nbsp;&nbsp;Conduct immediate inventory and supply chain stress-testing for hemp-derived products; simultaneously brief your legal and government affairs teams to monitor both Congressional committee schedules and White House executive order signals, and prepare contingency sourcing plans from compliant state-legal operations.</div>
   </div>
 </div>
 <script>
