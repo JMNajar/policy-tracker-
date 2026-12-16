@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "bills": {
     "Farm, Food, and National Security Act of 2026": {
       "status": "Received in the Senate.",
@@ -25,10 +25,6 @@
       "status": "Read twice and referred to the Committee on Finance.",
       "risk": "MEDIUM"
     },
-    "Marijuana 1-to-3 Act of 2025": {
-      "status": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be ",
-      "risk": "LOW"
-    },
     "Veterans Equal Access Act": {
       "status": "Referred to the Subcommittee on Health.",
       "risk": "LOW"
@@ -45,20 +41,12 @@
       "status": "Referred to the Committee on Ways and Means, and in addition to the Committees on Energy and Commerce, Agriculture, and ",
       "risk": "LOW"
     },
-    "STATES 2.0 Act": {
-      "status": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on the Judiciary, and Transportation",
-      "risk": "LOW"
-    },
     "Hemp Safety Enforcement Act": {
       "status": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
       "risk": "MEDIUM"
     },
     "Marijuana Impact on Medicaid Act of 2026": {
       "status": "Read twice and referred to the Committee on Finance.",
-      "risk": "LOW"
-    },
-    "Evidence-Based Drug Policy Act of 2025": {
-      "status": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on Energy and Commerce, ",
       "risk": "LOW"
     }
   },
