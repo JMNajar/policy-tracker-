@@ -446,11 +446,26 @@ document.addEventListener('keydown', function(e) { if (e.key === 'Escape') close
 <div class="container" style="padding-top:2rem;padding-bottom:1rem">
   <span class="section-tag tag-red">WEEK IN REVIEW</span>
   <h2>What Changed This Week</h2>
-  <p class="section-intro">No changes since 2026-12-20. Automatically compared against last week's build.</p>
+  <p class="section-intro">2 changes since 2026-12-21. Automatically compared against last week's build.</p>
   
-<p style="color:var(--muted);font-size:.92rem;padding:.75rem 0;">
-  No significant changes detected since 2026-12-20. All tracked bills remain in the same status.
-</p>
+<table class="data-table" style="margin-bottom:0">
+  <thead><tr>
+    <th style="width:80px">Change</th>
+    <th>Bill / Action</th>
+    <th>What Moved</th>
+  </tr></thead>
+  <tbody>
+  <tr onclick="window.open('https://www.congress.gov/bill/119th-congress/house-bill/11240','_blank')" style="cursor:pointer" title="View on Congress.gov">
+    <td style="width:80px;text-align:center"><span style="color:#E65100;font-weight:800;">UPDATE</span></td>
+    <td style="font-weight:600;color:var(--navy)">Hemp Guardrails Act</td>
+    <td style="color:var(--muted);font-size:.82rem">Status changed → <em>Referred to the Committee on Energy and Commerce, and in addition to the Committees on Agriculture, Veterans' Affairs, a</em></td>
+  </tr>
+  <tr onclick="window.open('https://www.congress.gov/bill/119th-congress/house-bill/11399','_blank')" style="cursor:pointer" title="View on Congress.gov">
+    <td style="width:80px;text-align:center"><span style="color:#2D6B2D;font-weight:800;">NEW</span></td>
+    <td style="font-weight:600;color:var(--navy)">To amend Federal law to create an expungement mechanism and a process to petition for expu…</td>
+    <td style="color:var(--muted);font-size:.82rem">Added to tracker — <span class="risk-badge risk-low">LOW</span></td>
+  </tr></tbody>
+</table>
 </div>
 <hr class="section-divider">
 
@@ -635,6 +650,32 @@ if(typeof toggleBrief==='undefined'){
 </script>
     </div>
     <div class="card" data-sectors="hemp">
+      <div class="card-source">Business of Cannabis</div>
+      <div class="card-title"><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96MktjNEFpR080Y2w3UHZYSWczZ1F6VFM5bUpMRDRFVmZZX0l5YURHb2l1Mk9YZDdpZDdxNFVhV1d5M200TGxMckYxRWI3Y3BUa2hDcmhUMk9ERzNETlBxVGhoOG9sb0E?oc=5" target="_blank" rel="noopener">US Intoxicating Hemp Ban Hits $30bn Industry, but Enforcement Remains on Hold - Business of Cannabis</a></div>
+      <div class="card-meta">Dec 17, 2026</div>
+      <div style="margin-top:.65rem">
+  <button onclick="toggleBrief('fc8498ae2bb4918f')" style="background:none;border:none;padding:0;color:#2D6B2D;font-size:.75rem;font-weight:700;cursor:pointer;display:flex;align-items:center;gap:.3rem">
+    <span id="arr-fc8498ae2bb4918f" style="font-size:.65rem">&#9654;</span> Executive Briefing
+  </button>
+  <div id="brief-fc8498ae2bb4918f" style="display:none;margin-top:.5rem;background:#E8F5E9;border-left:3px solid #2D6B2D;border-radius:0 6px 6px 0;padding:.6rem .85rem;font-size:.78rem;line-height:1.55">
+    <div style="margin-bottom:.3rem"><span style="font-weight:800;color:#1B4332">IMPACT</span>&nbsp;&nbsp;A federal ban on intoxicating hemp products (Delta-8, Delta-10, HHC) threatens $30bn in revenue primarily affecting hemp-derived cannabinoid producers, while creating competitive advantage for licensed cannabis operators in regulated markets who can capture displaced consumer demand.</div>
+    <div style="margin-bottom:.3rem"><span style="font-weight:800;color:#1B4332">TIMELINE</span>&nbsp;&nbsp;Enforcement remains suspended with no announced implementation date; however, executives should prepare for 60-180 day enforcement window once clarity emerges from DEA/USDA coordination, likely triggered by agency guidance rather than formal rulemaking.</div>
+    <div><span style="font-weight:800;color:#2D6B2D">ACTION</span>&nbsp;&nbsp;Audit your supply chain and product portfolio this month to identify exposure to hemp-derived cannabinoids; simultaneously model acquisition or partnership opportunities to capture market share from non-compliant competitors when enforcement begins.</div>
+  </div>
+</div>
+<script>
+if(typeof toggleBrief==='undefined'){
+  function toggleBrief(id){
+    var el=document.getElementById('brief-'+id);
+    var arr=document.getElementById('arr-'+id);
+    var open=el.style.display!=='none'&&el.style.display!=='';
+    el.style.display=open?'none':'block';
+    arr.innerHTML=open?'&#9654;':'&#9660;';
+  }
+}
+</script>
+    </div>
+    <div class="card" data-sectors="hemp">
       <div class="card-source">NC Newsline</div>
       <div class="card-title"><a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxPLW1aZWVoajZYVDdTRk1Hc1hKZXExUTIyY2xPOFJybEMxbWtYX2l2dG5zeHpUSEUtVTRGUGtsekliM3J3ZUs3VTJNSUpaZ1FnSUw1U0VRZExnZlBSakthZ2YxaXJSZlU3RUR4emhONmV1UHJiaUJSRmNwM3djNUY5TmNKdFBidmM1TDQzYUpRSDVUX1Vscm03NVFtQkFwMjhmVHlrZkxpcF9zSURMaXNra3ZuZlJSVXNWLXVFc1dRNnRDUFFpbE5fSEF4Y1JwVkk?oc=5" target="_blank" rel="noopener">As North Carolina considers legalizing marijuana, hemp businesses look for clarity after federal ban - NC Newsline</a></div>
       <div class="card-meta">Dec 17, 2026</div>
@@ -698,32 +739,6 @@ if(typeof toggleBrief==='undefined'){
     <div style="margin-bottom:.3rem"><span style="font-weight:800;color:#1B4332">IMPACT</span>&nbsp;&nbsp;Federal depository banking access would eliminate cash-only operations, enabling wire transfers, credit lines, and accounting transparency—directly reducing security costs, improving financial reporting accuracy, and opening institutional capital access currently unavailable to cannabis firms.</div>
     <div style="margin-bottom:.3rem"><span style="font-weight:800;color:#1B4332">TIMELINE</span>&nbsp;&nbsp;House passage is complete; Senate vote expected within 6-12 months pending scheduling, with implementation 60-90 days post-presidential signature if enacted.</div>
     <div><span style="font-weight:800;color:#2D6B2D">ACTION</span>&nbsp;&nbsp;Engage your CFO to map which banking relationships you'll pursue post-SAFE (institutional vs. cannabis-focused banks), audit current cash management costs to quantify savings, and prepare KYC/AML compliance documentation required by traditional lenders.</div>
-  </div>
-</div>
-<script>
-if(typeof toggleBrief==='undefined'){
-  function toggleBrief(id){
-    var el=document.getElementById('brief-'+id);
-    var arr=document.getElementById('arr-'+id);
-    var open=el.style.display!=='none'&&el.style.display!=='';
-    el.style.display=open?'none':'block';
-    arr.innerHTML=open?'&#9654;':'&#9660;';
-  }
-}
-</script>
-    </div>
-    <div class="card" data-sectors="hemp">
-      <div class="card-source">Brewers Association</div>
-      <div class="card-title"><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFZRMEZGUUt0YlFmWjl4Z1VRVmF6YXBaNnlleUVDRFdYRXMtMVZ5RFVVc2VFc3FsWjZpVThsZ29HZ1dVRXB2MDQ0ZW1fTmhDbG02bDY0YVBJOEZwVlE1ZTZpNHN5SXBmWWNUbUg2UjJITGpHaHp2dER4RjFuWVFlYzQ3YUZVQ2lEcXpHYmZIaVpSbXFRZl9kZG5yNWFhaWdNVWplSmt5VWk4M2g3TkQtYV9KYzdzWFk?oc=5" target="_blank" rel="noopener">Congress Passes Funding Bill, Hemp Restrictions Remain - Brewers Association</a></div>
-      <div class="card-meta">Dec 11, 2026</div>
-      <div style="margin-top:.65rem">
-  <button onclick="toggleBrief('9842fed91f10ab88')" style="background:none;border:none;padding:0;color:#2D6B2D;font-size:.75rem;font-weight:700;cursor:pointer;display:flex;align-items:center;gap:.3rem">
-    <span id="arr-9842fed91f10ab88" style="font-size:.65rem">&#9654;</span> Executive Briefing
-  </button>
-  <div id="brief-9842fed91f10ab88" style="display:none;margin-top:.5rem;background:#E8F5E9;border-left:3px solid #2D6B2D;border-radius:0 6px 6px 0;padding:.6rem .85rem;font-size:.78rem;line-height:1.55">
-    <div style="margin-bottom:.3rem"><span style="font-weight:800;color:#1B4332">IMPACT</span>&nbsp;&nbsp;Hemp restrictions maintained in federal funding bill create ongoing regulatory uncertainty for cannabis-adjacent products (CBD beverages, hemp-derived cannabinoids), limiting market expansion opportunities and cross-industry partnerships despite broader legalization momentum.</div>
-    <div style="margin-bottom:.3rem"><span style="font-weight:800;color:#1B4332">TIMELINE</span>&nbsp;&nbsp;Restrictions remain in effect immediately with no legislative relief expected before next Congressional session; monitor 2025 budget cycle for potential hemp policy amendments.</div>
-    <div><span style="font-weight:800;color:#2D6B2D">ACTION</span>&nbsp;&nbsp;Audit your current and pipeline product portfolio for hemp-derived ingredients or CBD claims; consult compliance counsel this week to assess exposure and determine whether reformulation or market repositioning is necessary before regulatory enforcement escalates.</div>
   </div>
 </div>
 <script>
