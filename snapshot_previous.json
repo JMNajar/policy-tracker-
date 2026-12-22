@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "bills": {
     "Farm, Food, and National Security Act of 2026": {
       "status": "Received in the Senate.",
@@ -51,10 +51,6 @@
     },
     "STATES 2.0 Act": {
       "status": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on the Judiciary, and Transportation",
-      "risk": "LOW"
-    },
-    "Marijuana Impact on Medicaid Act of 2026": {
-      "status": "Read twice and referred to the Committee on Finance.",
       "risk": "LOW"
     },
     "Evidence-Based Drug Policy Act of 2025": {
